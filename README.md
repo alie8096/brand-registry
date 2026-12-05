@@ -36,5 +36,8 @@ Therefore:
 - ViraPy — shared ViraPy brand logo archive
   <img width="30px" height="30px" align="center" alt="BME-latest" src="https://raw.githubusercontent.com/alie8096/brand-registry/main/ViraPy/latest/logo.png">
 
+- Orbita — shared Orbita brand logo archive
+  <img width="30px" height="30px" align="center" alt="Orbita-latest" src="https://raw.githubusercontent.com/alie8096/brand-registry/main/Orbita/latest/logo.png">
+
 See the LICENSE and COPYRIGHT files in the relevant collection
 and version directories.
